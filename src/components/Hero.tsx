@@ -40,7 +40,7 @@ const Hero = () => {
               <div className="absolute -inset-4 bg-gradient-to-r from-tech-blue via-tech-purple to-tech-green rounded-full blur-lg opacity-30 group-hover:opacity-50 transition-all duration-300"></div>
               <div className="relative w-36 h-36 md:w-44 md:h-44 rounded-full overflow-hidden border-4 border-tech-blue/30 backdrop-blur-sm">
                 <img 
-                  src="/lovable-uploads/eeefbf21-d5e0-41a2-a72c-c55febbc45cc.png" 
+                  src="https://i.postimg.cc/SKk3sxgz/mohimi.jpg" 
                   alt="Mohamed Himi"
                   className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
                 />
