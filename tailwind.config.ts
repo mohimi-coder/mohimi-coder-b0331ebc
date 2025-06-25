@@ -79,6 +79,9 @@ export default {
 				md: 'calc(var(--radius) - 2px)',
 				sm: 'calc(var(--radius) - 4px)'
 			},
+			backgroundSize: {
+				'300%': '300%',
+			},
 			keyframes: {
 				'accordion-down': {
 					from: {
@@ -129,6 +132,14 @@ export default {
 					'50%': {
 						backgroundPosition: '100% 50%',
 					}
+				},
+				'gradient-x': {
+					'0%, 100%': {
+						backgroundPosition: '0% 50%',
+					},
+					'50%': {
+						backgroundPosition: '100% 50%',
+					}
 				}
 			},
 			animation: {
@@ -138,6 +149,7 @@ export default {
 				'float': 'float 3s ease-in-out infinite',
 				'slide-up': 'slide-up 0.6s ease-out',
 				'gradient-shift': 'gradient-shift 3s ease infinite',
+				'gradient-x': 'gradient-x 3s ease infinite',
 			},
 			backgroundImage: {
 				'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
