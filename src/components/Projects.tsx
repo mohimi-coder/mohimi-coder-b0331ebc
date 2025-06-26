@@ -9,7 +9,8 @@ const Projects = () => {
       description: "A custom shell written in C that replicates Unix command behavior with advanced features like piping, redirections, and built-in commands.",
       tech: ["C", "Unix", "Shell Scripting"],
       color: "tech-blue",
-      features: ["Command parsing", "Process management", "Signal handling", "Environment variables"]
+      features: ["Command parsing", "Process management", "Signal handling", "Environment variables"],
+      githubUrl: "https://github.com/mohimi-coder/minishell"
     },
     {
       title: "Cub3D",
@@ -99,7 +100,7 @@ const Projects = () => {
                   variant="outline" 
                   size="sm" 
                   className={`w-full border-${project.color} text-${project.color} hover:bg-${project.color} hover:text-background`}
-                  onClick={() => window.open('https://github.com/mohimi-coder', '_blank')}
+                  onClick={() => window.open(project.githubUrl || 'https://github.com/mohimi-coder', '_blank')}
                 >
                   View Code
                 </Button>
