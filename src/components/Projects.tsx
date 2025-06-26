@@ -1,4 +1,3 @@
-
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 
@@ -17,28 +16,32 @@ const Projects = () => {
       description: "A simple 3D game engine using raycasting techniques, inspired by classic games like Wolfenstein 3D.",
       tech: ["C", "Graphics", "Raycasting"],
       color: "tech-green",
-      features: ["3D rendering", "Texture mapping", "Player movement", "Collision detection"]
+      features: ["3D rendering", "Texture mapping", "Player movement", "Collision detection"],
+      githubUrl: "https://github.com/mohimi-coder/cub3D"
     },
     {
       title: "Philosophers",
       description: "A multithreading/concurrency project solving the classic dining philosophers problem with proper synchronization.",
       tech: ["C", "Threading", "Mutexes"],
       color: "tech-purple",
-      features: ["Thread synchronization", "Deadlock prevention", "Resource management", "Performance optimization"]
+      features: ["Thread synchronization", "Deadlock prevention", "Resource management", "Performance optimization"],
+      githubUrl: "https://github.com/mohimi-coder/Philosophers"
     },
     {
       title: "ft_irc",
       description: "A socket programming project implementing an IRC (Internet Relay Chat) server with multiple client support.",
       tech: ["C++", "Networking", "Sockets"],
       color: "tech-blue",
-      features: ["Client-server architecture", "Real-time messaging", "Channel management", "User authentication"]
+      features: ["Client-server architecture", "Real-time messaging", "Channel management", "User authentication"],
+      githubUrl: "https://github.com/mohimi-coder/ft-irc"
     },
     {
       title: "Inception",
       description: "A Docker-based setup project showcasing container orchestration and multi-service architecture with automated deployment.",
       tech: ["Docker", "DevOps", "Nginx"],
       color: "tech-green",
-      features: ["Container orchestration", "Service isolation", "Automated deployment", "Load balancing"]
+      features: ["Container orchestration", "Service isolation", "Automated deployment", "Load balancing"],
+      githubUrl: "https://github.com/mohimi-coder/inception"
     }
   ];
 
