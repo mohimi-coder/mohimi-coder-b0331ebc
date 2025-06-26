@@ -1,6 +1,7 @@
 
 import { useState, useEffect } from 'react';
 import { Button } from '@/components/ui/button';
+import ThemeToggle from '@/components/ThemeToggle';
 
 const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -64,13 +65,16 @@ const Header = () => {
             </button>
           </div>
 
-          <Button 
-            variant="outline" 
-            className="border-tech-blue text-tech-blue hover:bg-tech-blue hover:text-background transition-all duration-300"
-            onClick={() => window.open('https://github.com/mohimi-coder', '_blank')}
-          >
-            GitHub
-          </Button>
+          <div className="flex items-center space-x-3">
+            <ThemeToggle />
+            <Button 
+              variant="outline" 
+              className="border-tech-blue text-tech-blue hover:bg-tech-blue hover:text-background transition-all duration-300"
+              onClick={() => window.open('https://github.com/mohimi-coder', '_blank')}
+            >
+              GitHub
+            </Button>
+          </div>
         </div>
       </nav>
     </header>
