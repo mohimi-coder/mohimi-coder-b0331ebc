@@ -28,10 +28,18 @@ const Projects = () => {
       githubUrl: "https://github.com/mohimi-coder/Philosophers"
     },
     {
+      title: "Push_swap",
+      description: "An algorithm project involving two stacks (Stack A and Stack B) where Stack A contains a random list of unorganized numbers that need to be sorted using a limited set of operations.",
+      tech: ["C", "Algorithms", "Data Structures"],
+      color: "tech-blue",
+      features: ["Stack manipulation", "Sorting algorithms", "Operation optimization", "Memory management"],
+      githubUrl: "https://github.com/mohimi-coder/push_swap"
+    },
+    {
       title: "ft_irc",
       description: "A socket programming project implementing an IRC (Internet Relay Chat) server with multiple client support.",
       tech: ["C++", "Networking", "Sockets"],
-      color: "tech-blue",
+      color: "tech-green",
       features: ["Client-server architecture", "Real-time messaging", "Channel management", "User authentication"],
       githubUrl: "https://github.com/mohimi-coder/ft-irc"
     },
@@ -39,7 +47,7 @@ const Projects = () => {
       title: "Inception",
       description: "A Docker-based setup project showcasing container orchestration and multi-service architecture with automated deployment.",
       tech: ["Docker", "DevOps", "Nginx"],
-      color: "tech-green",
+      color: "tech-purple",
       features: ["Container orchestration", "Service isolation", "Automated deployment", "Load balancing"],
       githubUrl: "https://github.com/mohimi-coder/inception"
     }
