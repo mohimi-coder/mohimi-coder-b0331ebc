@@ -37,7 +37,7 @@ const Projects = () => {
       color: "tech-blue",
       features: ["Stack manipulation", "Sorting algorithms", "Operation optimization", "Memory management"],
       githubUrl: "https://github.com/mohimi-coder/push_swap",
-      image: "https://images.unsplash.com/photo-1509228468518-180dd4864904?w=400&h=250&fit=crop&crop=center"
+      image: "https://i.postimg.cc/y8WV2cJZ/maxresdefault.jpg"
     },
     {
       title: "ft_irc",
