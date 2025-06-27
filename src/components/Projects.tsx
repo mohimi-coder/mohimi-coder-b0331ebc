@@ -1,3 +1,4 @@
+
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 
@@ -9,7 +10,8 @@ const Projects = () => {
       tech: ["C", "Unix", "Shell Scripting"],
       color: "tech-blue",
       features: ["Command parsing", "Process management", "Signal handling", "Environment variables"],
-      githubUrl: "https://github.com/mohimi-coder/minishell"
+      githubUrl: "https://github.com/mohimi-coder/minishell",
+      image: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400&h=250&fit=crop&crop=center"
     },
     {
       title: "Cub3D",
@@ -17,7 +19,8 @@ const Projects = () => {
       tech: ["C", "Graphics", "Raycasting"],
       color: "tech-green",
       features: ["3D rendering", "Texture mapping", "Player movement", "Collision detection"],
-      githubUrl: "https://github.com/mohimi-coder/cub3D"
+      githubUrl: "https://github.com/mohimi-coder/cub3D",
+      image: "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=400&h=250&fit=crop&crop=center"
     },
     {
       title: "Philosophers",
@@ -25,7 +28,8 @@ const Projects = () => {
       tech: ["C", "Threading", "Mutexes"],
       color: "tech-purple",
       features: ["Thread synchronization", "Deadlock prevention", "Resource management", "Performance optimization"],
-      githubUrl: "https://github.com/mohimi-coder/Philosophers"
+      githubUrl: "https://github.com/mohimi-coder/Philosophers",
+      image: "https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?w=400&h=250&fit=crop&crop=center"
     },
     {
       title: "Push_swap",
@@ -33,7 +37,8 @@ const Projects = () => {
       tech: ["C", "Algorithms", "Data Structures"],
       color: "tech-blue",
       features: ["Stack manipulation", "Sorting algorithms", "Operation optimization", "Memory management"],
-      githubUrl: "https://github.com/mohimi-coder/push_swap"
+      githubUrl: "https://github.com/mohimi-coder/push_swap",
+      image: "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=400&h=250&fit=crop&crop=center"
     },
     {
       title: "ft_irc",
@@ -41,7 +46,8 @@ const Projects = () => {
       tech: ["C++", "Networking", "Sockets"],
       color: "tech-green",
       features: ["Client-server architecture", "Real-time messaging", "Channel management", "User authentication"],
-      githubUrl: "https://github.com/mohimi-coder/ft-irc"
+      githubUrl: "https://github.com/mohimi-coder/ft-irc",
+      image: "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=400&h=250&fit=crop&crop=center"
     },
     {
       title: "Inception",
@@ -49,7 +55,8 @@ const Projects = () => {
       tech: ["Docker", "DevOps", "Nginx"],
       color: "tech-purple",
       features: ["Container orchestration", "Service isolation", "Automated deployment", "Load balancing"],
-      githubUrl: "https://github.com/mohimi-coder/inception"
+      githubUrl: "https://github.com/mohimi-coder/inception",
+      image: "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=400&h=250&fit=crop&crop=center"
     }
   ];
 
@@ -68,15 +75,24 @@ const Projects = () => {
           {projects.map((project, index) => (
             <Card 
               key={project.title} 
-              className="tech-glow bg-card/50 backdrop-blur-sm border-border/50 hover:border-border transition-all duration-300 group"
+              className="tech-glow bg-card/50 backdrop-blur-sm border-border/50 hover:border-border transition-all duration-300 group overflow-hidden"
               style={{ animationDelay: `${index * 0.1}s` }}
             >
+              <div className="relative h-48 overflow-hidden">
+                <img 
+                  src={project.image} 
+                  alt={project.title}
+                  className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
+                <div className={`absolute top-4 right-4 w-3 h-3 bg-${project.color} rounded-full animate-pulse`}></div>
+              </div>
+
               <CardHeader>
                 <div className="flex items-center justify-between mb-2">
                   <CardTitle className={`text-${project.color} group-hover:text-${project.color}/80 transition-colors`}>
                     {project.title}
                   </CardTitle>
-                  <div className={`w-3 h-3 bg-${project.color} rounded-full animate-pulse`}></div>
                 </div>
                 <CardDescription className="text-muted-foreground">
                   {project.description}
