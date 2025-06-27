@@ -1,4 +1,5 @@
 
+
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 
@@ -11,7 +12,7 @@ const Projects = () => {
       color: "tech-blue",
       features: ["Command parsing", "Process management", "Signal handling", "Environment variables"],
       githubUrl: "https://github.com/mohimi-coder/minishell",
-      image: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400&h=250&fit=crop&crop=center"
+      image: "https://images.unsplash.com/photo-1629654297299-c8506221ca97?w=400&h=250&fit=crop&crop=center"
     },
     {
       title: "Cub3D",
@@ -20,7 +21,7 @@ const Projects = () => {
       color: "tech-green",
       features: ["3D rendering", "Texture mapping", "Player movement", "Collision detection"],
       githubUrl: "https://github.com/mohimi-coder/cub3D",
-      image: "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=400&h=250&fit=crop&crop=center"
+      image: "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=400&h=250&fit=crop&crop=center"
     },
     {
       title: "Philosophers",
@@ -29,7 +30,7 @@ const Projects = () => {
       color: "tech-purple",
       features: ["Thread synchronization", "Deadlock prevention", "Resource management", "Performance optimization"],
       githubUrl: "https://github.com/mohimi-coder/Philosophers",
-      image: "https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?w=400&h=250&fit=crop&crop=center"
+      image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=250&fit=crop&crop=center"
     },
     {
       title: "Push_swap",
@@ -38,7 +39,7 @@ const Projects = () => {
       color: "tech-blue",
       features: ["Stack manipulation", "Sorting algorithms", "Operation optimization", "Memory management"],
       githubUrl: "https://github.com/mohimi-coder/push_swap",
-      image: "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=400&h=250&fit=crop&crop=center"
+      image: "https://images.unsplash.com/photo-1509228468518-180dd4864904?w=400&h=250&fit=crop&crop=center"
     },
     {
       title: "ft_irc",
@@ -47,7 +48,7 @@ const Projects = () => {
       color: "tech-green",
       features: ["Client-server architecture", "Real-time messaging", "Channel management", "User authentication"],
       githubUrl: "https://github.com/mohimi-coder/ft-irc",
-      image: "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=400&h=250&fit=crop&crop=center"
+      image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400&h=250&fit=crop&crop=center"
     },
     {
       title: "Inception",
@@ -56,7 +57,7 @@ const Projects = () => {
       color: "tech-purple",
       features: ["Container orchestration", "Service isolation", "Automated deployment", "Load balancing"],
       githubUrl: "https://github.com/mohimi-coder/inception",
-      image: "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=400&h=250&fit=crop&crop=center"
+      image: "https://images.unsplash.com/photo-1605745341112-85968b19335b?w=400&h=250&fit=crop&crop=center"
     }
   ];
 
@@ -141,3 +142,4 @@ const Projects = () => {
 };
 
 export default Projects;
+
