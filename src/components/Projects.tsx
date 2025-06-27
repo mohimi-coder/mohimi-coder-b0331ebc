@@ -1,5 +1,3 @@
-
-
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 
@@ -30,7 +28,7 @@ const Projects = () => {
       color: "tech-purple",
       features: ["Thread synchronization", "Deadlock prevention", "Resource management", "Performance optimization"],
       githubUrl: "https://github.com/mohimi-coder/Philosophers",
-      image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=250&fit=crop&crop=center"
+      image: "https://i.postimg.cc/DfptWDjt/358173087-503686b3-f6ae-4851-8a7d-9feab20cee39.png"
     },
     {
       title: "Push_swap",
@@ -142,4 +140,3 @@ const Projects = () => {
 };
 
 export default Projects;
-
