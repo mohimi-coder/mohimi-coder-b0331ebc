@@ -1,11 +1,14 @@
 
 import { useState, useEffect } from 'react';
 import { Button } from '@/components/ui/button';
+import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
+import { Menu } from 'lucide-react';
 import ThemeToggle from '@/components/ThemeToggle';
 
 const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [activeSection, setActiveSection] = useState('home');
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -37,6 +40,7 @@ const Header = () => {
     const element = document.getElementById(sectionId);
     if (element) {
       element.scrollIntoView({ behavior: 'smooth' });
+      setIsMobileMenuOpen(false); // Close mobile menu after navigation
     }
   };
 
@@ -58,6 +62,7 @@ const Header = () => {
             Mohamed<span className="text-tech-green">.</span>
           </div>
           
+          {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-2">
             {navItems.map((item) => (
               <button
@@ -91,9 +96,51 @@ const Header = () => {
 
           <div className="flex items-center space-x-3">
             <ThemeToggle />
+            
+            {/* Mobile Menu */}
+            <div className="md:hidden">
+              <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
+                <SheetTrigger asChild>
+                  <Button variant="ghost" size="icon" className="text-foreground hover:text-tech-blue">
+                    <Menu className="h-6 w-6" />
+                  </Button>
+                </SheetTrigger>
+                <SheetContent side="right" className="w-[300px] sm:w-[400px]">
+                  <div className="flex flex-col space-y-4 mt-8">
+                    {navItems.map((item) => (
+                      <button
+                        key={item.id}
+                        onClick={() => scrollToSection(item.id)}
+                        className={`text-left px-4 py-3 text-lg font-medium rounded-lg transition-all duration-300 ${
+                          activeSection === item.id
+                            ? 'text-tech-blue bg-tech-blue/10 border border-tech-blue/20'
+                            : 'text-foreground hover:text-tech-blue hover:bg-accent/50'
+                        }`}
+                      >
+                        {item.label}
+                      </button>
+                    ))}
+                    <div className="pt-4 border-t border-border">
+                      <Button 
+                        variant="outline" 
+                        className="w-full border-tech-blue text-tech-blue hover:bg-tech-blue hover:text-background transition-all duration-300"
+                        onClick={() => {
+                          window.open('https://github.com/mohimi-coder', '_blank');
+                          setIsMobileMenuOpen(false);
+                        }}
+                      >
+                        GitHub
+                      </Button>
+                    </div>
+                  </div>
+                </SheetContent>
+              </Sheet>
+            </div>
+            
+            {/* Desktop GitHub Button */}
             <Button 
               variant="outline" 
-              className="border-tech-blue text-tech-blue hover:bg-tech-blue hover:text-background transition-all duration-300 shadow-lg shadow-tech-blue/20 hover:shadow-tech-blue/40"
+              className="hidden md:flex border-tech-blue text-tech-blue hover:bg-tech-blue hover:text-background transition-all duration-300 shadow-lg shadow-tech-blue/20 hover:shadow-tech-blue/40"
               onClick={() => window.open('https://github.com/mohimi-coder', '_blank')}
             >
               GitHub
