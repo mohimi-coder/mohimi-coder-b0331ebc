@@ -3,21 +3,22 @@ import React from 'react';
 
 const AnimatedBackground = () => {
   return (
-    <div className="fixed inset-0 -z-10 overflow-hidden">
+    <div className="fixed inset-0 -z-10 overflow-hidden pointer-events-none">
       {/* Space gradient background */}
       <div className="absolute inset-0 bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900" />
       
       {/* Stars */}
       <div className="absolute inset-0">
-        {[...Array(100)].map((_, i) => (
+        {[...Array(150)].map((_, i) => (
           <div
-            key={i}
+            key={`star-${i}`}
             className="absolute w-1 h-1 bg-white rounded-full animate-pulse"
             style={{
               left: `${Math.random() * 100}%`,
               top: `${Math.random() * 100}%`,
               animationDelay: `${Math.random() * 3}s`,
               animationDuration: `${2 + Math.random() * 2}s`,
+              opacity: Math.random() * 0.8 + 0.2,
             }}
           />
         ))}
@@ -82,10 +83,10 @@ const AnimatedBackground = () => {
 
       {/* Floating cosmic dust/particles */}
       <div className="absolute inset-0">
-        {[...Array(30)].map((_, i) => (
+        {[...Array(50)].map((_, i) => (
           <div
-            key={i}
-            className="absolute w-2 h-2 bg-white/10 rounded-full animate-float"
+            key={`particle-${i}`}
+            className="absolute w-1 h-1 bg-white/20 rounded-full animate-float"
             style={{
               left: `${Math.random() * 100}%`,
               top: `${Math.random() * 100}%`,
@@ -100,6 +101,22 @@ const AnimatedBackground = () => {
       <div className="absolute top-0 left-0 w-1/2 h-1/2 bg-gradient-radial from-purple-500/10 to-transparent blur-3xl animate-pulse" />
       <div className="absolute bottom-0 right-0 w-1/2 h-1/2 bg-gradient-radial from-blue-500/10 to-transparent blur-3xl animate-pulse" style={{ animationDelay: '2s' }} />
       <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-1/3 h-1/3 bg-gradient-radial from-green-500/10 to-transparent blur-3xl animate-pulse" style={{ animationDelay: '4s' }} />
+      
+      {/* Shooting stars */}
+      <div className="absolute inset-0">
+        {[...Array(3)].map((_, i) => (
+          <div
+            key={`shooting-star-${i}`}
+            className="absolute w-2 h-2 bg-white rounded-full opacity-0"
+            style={{
+              left: `${10 + i * 30}%`,
+              top: `${20 + i * 20}%`,
+              animation: `shooting-star 4s linear infinite`,
+              animationDelay: `${i * 2}s`,
+            }}
+          />
+        ))}
+      </div>
     </div>
   );
 };

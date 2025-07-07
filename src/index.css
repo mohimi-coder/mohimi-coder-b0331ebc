@@ -123,6 +123,23 @@
     }
   }
   
+  @keyframes shooting-star {
+    0% {
+      opacity: 0;
+      transform: translateX(-100px) translateY(-100px);
+    }
+    10% {
+      opacity: 1;
+    }
+    90% {
+      opacity: 1;
+    }
+    100% {
+      opacity: 0;
+      transform: translateX(300px) translateY(300px);
+    }
+  }
+  
   .gradient-text {
     @apply bg-gradient-to-r from-tech-blue via-tech-purple to-tech-green bg-clip-text text-transparent;
     background-size: 200% 200%;
