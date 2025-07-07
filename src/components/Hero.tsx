@@ -1,4 +1,3 @@
-
 import { Button } from '@/components/ui/button';
 import { ArrowDown, Code, Sparkles } from 'lucide-react';
 
@@ -12,8 +11,8 @@ const Hero = () => {
 
   return (
     <section id="home" className="min-h-screen flex items-center justify-center relative overflow-hidden">
-      {/* Subtle overlay for better text readability */}
-      <div className="absolute inset-0 bg-background/10 backdrop-blur-[1px]"></div>
+      {/* Reduced overlay opacity to show animated background */}
+      <div className="absolute inset-0 bg-background/5 backdrop-blur-[0.5px]"></div>
 
       <div className="container mx-auto px-6 text-center relative z-10">
         <div className="animate-slide-up max-w-5xl mx-auto">
