@@ -11,24 +11,15 @@ const Hero = () => {
   };
 
   return (
-    <section id="home" className="min-h-screen flex items-center justify-center relative overflow-hidden bg-gradient-to-br from-background via-background to-secondary/20">
-      {/* Enhanced animated background elements */}
-      <div className="absolute inset-0 opacity-10">
-        <div className="absolute top-20 left-20 w-72 h-72 bg-tech-blue rounded-full blur-3xl animate-float"></div>
-        <div className="absolute bottom-20 right-20 w-96 h-96 bg-tech-purple rounded-full blur-3xl animate-float" style={{animationDelay: '1s'}}></div>
-        <div className="absolute top-1/2 left-1/2 w-80 h-80 bg-tech-green rounded-full blur-3xl animate-float" style={{animationDelay: '2s'}}></div>
-      </div>
-
-      {/* Grid pattern overlay */}
-      <div className="absolute inset-0 opacity-5">
-        <div className="h-full w-full bg-[linear-gradient(rgba(0,210,255,0.1)_1px,transparent_1px),linear-gradient(90deg,rgba(0,210,255,0.1)_1px,transparent_1px)] bg-[size:50px_50px]"></div>
-      </div>
+    <section id="home" className="min-h-screen flex items-center justify-center relative overflow-hidden">
+      {/* Subtle overlay for better text readability */}
+      <div className="absolute inset-0 bg-background/10 backdrop-blur-[1px]"></div>
 
       <div className="container mx-auto px-6 text-center relative z-10">
         <div className="animate-slide-up max-w-5xl mx-auto">
           {/* Status indicator */}
           <div className="mb-8 flex justify-center">
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-tech-green/10 border border-tech-green/20">
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-tech-green/20 border border-tech-green/30 backdrop-blur-sm">
               <div className="w-2 h-2 bg-tech-green rounded-full animate-pulse"></div>
               <span className="text-sm text-tech-green font-medium">Available for projects</span>
             </div>
@@ -82,7 +73,7 @@ const Hero = () => {
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-16">
             <Button 
               size="lg" 
-              className="bg-gradient-to-r from-tech-blue to-tech-purple hover:from-tech-blue/80 hover:to-tech-purple/80 text-white font-semibold px-8 py-4 text-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105"
+              className="bg-gradient-to-r from-tech-blue to-tech-purple hover:from-tech-blue/80 hover:to-tech-purple/80 text-white font-semibold px-8 py-4 text-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105 backdrop-blur-sm"
               onClick={() => scrollToSection('projects')}
             >
               <Code className="w-5 h-5 mr-2" />
@@ -91,7 +82,7 @@ const Hero = () => {
             <Button 
               variant="outline" 
               size="lg"
-              className="border-2 border-tech-green text-tech-green hover:bg-tech-green hover:text-background px-8 py-4 text-lg font-semibold shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105"
+              className="border-2 border-tech-green text-tech-green hover:bg-tech-green hover:text-background px-8 py-4 text-lg font-semibold shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105 backdrop-blur-sm"
               onClick={() => scrollToSection('contact')}
             >
               Get In Touch
@@ -99,7 +90,7 @@ const Hero = () => {
             <Button 
               variant="ghost" 
               size="lg"
-              className="text-tech-purple hover:text-tech-purple/80 hover:bg-tech-purple/10 px-8 py-4 text-lg font-semibold border-2 border-transparent hover:border-tech-purple/20 transition-all duration-300"
+              className="text-tech-purple hover:text-tech-purple/80 hover:bg-tech-purple/10 px-8 py-4 text-lg font-semibold border-2 border-transparent hover:border-tech-purple/20 transition-all duration-300 backdrop-blur-sm"
               onClick={() => window.open('https://github.com/mohimi-coder', '_blank')}
             >
               GitHub →
@@ -113,7 +104,7 @@ const Hero = () => {
               {['React', 'TypeScript', 'Python', 'Node.js', 'Tailwind'].map((tech, index) => (
                 <span 
                   key={tech}
-                  className="px-3 py-1 bg-secondary/50 border border-border/50 rounded-full text-sm font-medium text-foreground/80 hover:text-foreground hover:border-tech-blue/50 transition-all duration-300"
+                  className="px-3 py-1 bg-secondary/30 border border-border/30 rounded-full text-sm font-medium text-foreground/80 hover:text-foreground hover:border-tech-blue/50 transition-all duration-300 backdrop-blur-sm"
                   style={{animationDelay: `${index * 100}ms`}}
                 >
                   {tech}
@@ -127,7 +118,7 @@ const Hero = () => {
         <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2">
           <div className="flex flex-col items-center gap-2 animate-bounce">
             <span className="text-xs text-muted-foreground font-mono">Scroll to explore</span>
-            <div className="w-6 h-10 border-2 border-tech-blue/50 rounded-full flex justify-center">
+            <div className="w-6 h-10 border-2 border-tech-blue/50 rounded-full flex justify-center backdrop-blur-sm">
               <ArrowDown className="w-4 h-4 text-tech-blue animate-pulse mt-1" />
             </div>
           </div>
