@@ -1,49 +1,81 @@
+import { Heart, Github, Linkedin, Mail, ArrowUp } from 'lucide-react';
+import { Button } from './ui/button';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
 
+  const scrollToTop = () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
   return (
-    <footer className="bg-secondary/30 border-t border-border/50 py-8">
-      <div className="container mx-auto px-6">
-        <div className="flex flex-col md:flex-row justify-between items-center">
-          <div className="mb-4 md:mb-0">
-            <p className="text-muted-foreground text-sm">
-              © {currentYear} Mohamed Himi. Built with passion and modern web technologies.
+    <footer className="relative bg-gradient-to-b from-secondary/30 to-background border-t border-border/50 py-12 overflow-hidden">
+      {/* Background decoration */}
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-tech-blue/5 via-transparent to-transparent"></div>
+      
+      <div className="container mx-auto px-6 relative z-10">
+        <div className="flex flex-col md:flex-row justify-between items-center gap-8 mb-8">
+          {/* Brand */}
+          <div className="text-center md:text-left">
+            <h3 className="text-2xl font-bold gradient-text mb-2">Mohamed<span className="text-tech-green">.</span></h3>
+            <p className="text-sm text-muted-foreground max-w-md">
+              Full Stack Developer passionate about building exceptional digital experiences
             </p>
           </div>
           
-          <div className="flex items-center space-x-6">
-            <a 
-              href="https://github.com/mohimi-coder" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="text-muted-foreground hover:text-tech-blue transition-colors duration-300"
+          {/* Social Links */}
+          <div className="flex items-center gap-4">
+            <Button
+              variant="ghost"
+              size="icon"
+              className="rounded-full hover:bg-tech-blue/10 hover:text-tech-blue transition-all duration-300 hover:scale-110"
+              onClick={() => window.open('https://github.com/mohimi-coder', '_blank')}
             >
-              GitHub
-            </a>
-            <a 
-              href="https://linkedin.com/in/mohamed-himi1" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="text-muted-foreground hover:text-tech-green transition-colors duration-300"
+              <Github className="w-5 h-5" />
+            </Button>
+            <Button
+              variant="ghost"
+              size="icon"
+              className="rounded-full hover:bg-tech-green/10 hover:text-tech-green transition-all duration-300 hover:scale-110"
+              onClick={() => window.open('https://linkedin.com/in/mohamed-himi1', '_blank')}
             >
-              LinkedIn
-            </a>
-            <a 
-              href="mailto:mhimi1337@gmail.com"
-              className="text-muted-foreground hover:text-tech-purple transition-colors duration-300"
+              <Linkedin className="w-5 h-5" />
+            </Button>
+            <Button
+              variant="ghost"
+              size="icon"
+              className="rounded-full hover:bg-tech-purple/10 hover:text-tech-purple transition-all duration-300 hover:scale-110"
+              onClick={() => window.open('mailto:mhimi1337@gmail.com', '_blank')}
             >
-              Email
-            </a>
+              <Mail className="w-5 h-5" />
+            </Button>
           </div>
+
+          {/* Scroll to Top */}
+          <Button
+            variant="outline"
+            size="icon"
+            className="rounded-full border-2 border-tech-blue/30 hover:border-tech-blue hover:bg-tech-blue/10 transition-all duration-300 hover:scale-110"
+            onClick={scrollToTop}
+          >
+            <ArrowUp className="w-5 h-5" />
+          </Button>
         </div>
         
-        <div className="mt-6 pt-6 border-t border-border/30 text-center">
-          <p className="text-xs text-muted-foreground">
-            Designed and developed with <span className="text-tech-blue">React</span>, 
-            <span className="text-tech-green"> TypeScript</span>, and 
-            <span className="text-tech-purple"> Tailwind CSS</span>
-          </p>
+        <div className="border-t border-border/30 pt-8">
+          <div className="flex flex-col md:flex-row justify-between items-center gap-4">
+            <p className="text-sm text-muted-foreground text-center md:text-left">
+              © {currentYear} Mohamed Himi. Built with <Heart className="w-4 h-4 inline text-red-500 animate-pulse" /> and modern web technologies.
+            </p>
+            
+            <div className="flex items-center gap-2 text-xs text-muted-foreground">
+              <span className="text-tech-blue font-mono">React</span>
+              <span>•</span>
+              <span className="text-tech-green font-mono">TypeScript</span>
+              <span>•</span>
+              <span className="text-tech-purple font-mono">Tailwind CSS</span>
+            </div>
+          </div>
         </div>
       </div>
     </footer>
